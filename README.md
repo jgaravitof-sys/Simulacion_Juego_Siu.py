@@ -78,5 +78,5 @@ Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 
 ## Autor
 
-Juan Felipe Garavito
+Juan Felipe Garavito y 
 Juan Fernando Fonseca
